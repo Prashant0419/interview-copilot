@@ -1,0 +1,76 @@
+/* Full-screen glass layer */
+.overlay-glass {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.15); /* transparent layer */
+  backdrop-filter: blur(8px);            /* standard blur */
+  -webkit-backdrop-filter: blur(8px);    /* Chrome/Safari support */
+  pointer-events: none;                  /* clicks pass through */
+  z-index: 9998;
+}
+
+/* Floating copilot panel */
+.overlay-panel {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 420px;
+  padding: 20px;
+  border-radius: 12px;
+  background: rgba(30, 30, 30, 0.85);    /* darker glass for contrast */
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  color: #fff;
+  box-shadow: 0 4px 30px rgba(0,0,0,0.3);
+  font-family: Arial, sans-serif;
+  z-index: 9999;
+}
+
+/* Sections inside panel */
+.section {
+  margin-bottom: 15px;
+  color: #fff;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: #fff;
+}
+
+input {
+  width: 250px;
+  padding: 6px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background: rgba(255, 255, 255, 0.95);
+  color: #000;
+}
+
+button {
+  margin-left: 10px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: none;
+  background: #0078d4;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #005a9e;
+}
+
+/* Answer box */
+.answer {
+  max-height: 150px;
+  overflow-y: auto;
+  background: rgba(255,255,255,0.1);
+  padding: 8px;
+  border-radius: 6px;
+}

@@ -1,0 +1,32 @@
+nohup: ignoring input
+✅ Backend running on http://localhost:5002
+TypeError: fetch failed
+    at node:internal/deps/undici/undici:14902:13
+    at async post (/home/ubuntu/interview-copilot/backend/node_modules/ollama/dist/browser.cjs:154:20)
+    at async Ollama.processStreamableRequest (/home/ubuntu/interview-copilot/backend/node_modules/ollama/dist/browser.cjs:280:25)
+    at async /home/ubuntu/interview-copilot/backend/server.js:20:20 {
+  [cause]: HeadersTimeoutError: Headers Timeout Error
+      at FastTimer.onParserTimeout [as _onTimeout] (node:internal/deps/undici/undici:6363:32)
+      at Timeout.onTick [as _onTimeout] (node:internal/deps/undici/undici:2326:17)
+      at listOnTimeout (node:internal/timers:581:17)
+      at process.processTimers (node:internal/timers:519:7) {
+    code: 'UND_ERR_HEADERS_TIMEOUT',
+    [Symbol(undici.error.UND_ERR)]: true,
+    [Symbol(undici.error.UND_ERR_HEADERS_TIMEOUT)]: true
+  }
+}
+TypeError: fetch failed
+    at node:internal/deps/undici/undici:14902:13
+    at async post (/home/ubuntu/interview-copilot/backend/node_modules/ollama/dist/browser.cjs:154:20)
+    at async Ollama.processStreamableRequest (/home/ubuntu/interview-copilot/backend/node_modules/ollama/dist/browser.cjs:280:25)
+    at async /home/ubuntu/interview-copilot/backend/server.js:20:20 {
+  [cause]: HeadersTimeoutError: Headers Timeout Error
+      at FastTimer.onParserTimeout [as _onTimeout] (node:internal/deps/undici/undici:6363:32)
+      at Timeout.onTick [as _onTimeout] (node:internal/deps/undici/undici:2326:17)
+      at listOnTimeout (node:internal/timers:581:17)
+      at process.processTimers (node:internal/timers:519:7) {
+    code: 'UND_ERR_HEADERS_TIMEOUT',
+    [Symbol(undici.error.UND_ERR)]: true,
+    [Symbol(undici.error.UND_ERR_HEADERS_TIMEOUT)]: true
+  }
+}

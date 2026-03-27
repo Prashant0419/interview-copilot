@@ -1,0 +1,17 @@
+{
+  "name": "interview-copilot",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "frontend": "npm run start --prefix frontend",
+    "backend": "npm run start --prefix backend",
+    "electron": "wait-on http://localhost:3000 && xvfb-run -a npx electron electron --no-sandbox --disable-gpu",
+    "start": "concurrently \"npm run frontend\" \"npm run backend\" \"npm run electron\""
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "devDependencies": {
+    "wait-on": "^9.0.4"
+  }
+}
